@@ -1,0 +1,13 @@
+[project]
+name = "pdf-to-cbz"
+version = "0.1.0"
+description = "Convert a scanned PDF book into a CBZ of pre-rendered, whitened page images sized for an e-reader"
+requires-python = ">=3.12"
+dependencies = [
+    "pymupdf>=1.28.0",
+    "pillow>=12.3.0",
+    "numpy>=2.5.1",
+]
+
+[tool.uv]
+package = false

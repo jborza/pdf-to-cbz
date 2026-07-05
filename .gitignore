@@ -1,0 +1,6 @@
+.venv/
+books/
+out/
+*.cbz
+__pycache__/
+*.pyc
